@@ -6,11 +6,11 @@
 <title>Agência Pluma — Sites, SaaS, Softwares e IA de Atendimento</title>
 <meta name="description" content="A Agência Pluma cria sites, SaaS, softwares sob medida e IAs de atendimento que vendem, atendem e organizam sua empresa 24 horas por dia.">
 <meta property="og:title" content="Agência Pluma — Tecnologia que trabalha pelo seu negócio">
-<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image" content="assets/img/og-image.webp">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:description" content="Sites, SaaS, softwares sob medida e IAs de atendimento que trabalham pelo seu negócio 24 horas por dia.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/pluma-icone.png">
+<link rel="icon" href="assets/pluma-icone.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Michroma&display=swap" rel="stylesheet">
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
@@ -786,7 +786,7 @@ html.lock{overflow:hidden}
 .stp i.gi img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
 .stp.now i.gi{box-shadow:0 0 0 2px var(--o)}
 #servicos,#cases{isolation:isolate;position:relative}
-#servicos::before,#cases::before{content:"";position:absolute;left:0;right:0;bottom:0;height:72%;z-index:-1;pointer-events:none;opacity:.9;background:url(assets/img/bg-aurora.jpg) center bottom/cover no-repeat;-webkit-mask:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.55) 35%,#000 75%);mask:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.55) 35%,#000 75%)}
+#servicos::before,#cases::before{content:"";position:absolute;left:0;right:0;bottom:0;height:72%;z-index:-1;pointer-events:none;opacity:.9;background:url(assets/img/bg-aurora.webp) center bottom/cover no-repeat;-webkit-mask:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.55) 35%,#000 75%);mask:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.55) 35%,#000 75%)}
 #cases::before{height:60%;border-radius:0 0 44px 44px}
 #servicos::before{-webkit-mask:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.6) 35%,#000 62%,rgba(0,0,0,.6) 82%,transparent 100%);mask:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.6) 35%,#000 62%,rgba(0,0,0,.6) 82%,transparent 100%)}
 @media(max-width:780px){#servicos::before,#cases::before{height:45%}.tile.gtile{width:58px;height:58px}.tile.sm.gtile{width:46px;height:46px}}
@@ -856,7 +856,8 @@ html.lock{overflow:hidden}
    MOBILE (v9) — compacto, carrosséis de deslizar e cards empilhando
    ====================================================================== */
 html,body{overflow-x:clip!important}
-.hero,.tech,.dark,.tst,.faqd,.fin,#servicos,#planos,#cases,#processo{overflow-x:clip}
+.tech,.dark,.tst,.faqd,.fin,#servicos,#planos,#cases,#processo{overflow-x:clip}
+.fan{overflow:hidden}
 .mdots{display:none}
 @media(max-width:780px){
   body{font-size:15px}
@@ -1220,6 +1221,21 @@ html,body{overflow-x:clip!important}
   .hbg img{object-position:92% 30%;transform:scale(1.25);transform-origin:100% 0}
   .hbg::after{background:radial-gradient(ellipse 95% 30% at 50% 48%,rgba(255,250,244,.82),rgba(255,250,244,.35) 60%,rgba(255,250,244,0)),linear-gradient(180deg,rgba(255,240,225,0) 0%,rgba(255,240,225,0) 45%,#fff 88%)}
 }
+
+/* ===== mobile v17: desempenho ===== */
+.off,.off *{animation-play-state:paused!important}
+@media(max-width:780px){
+  .fan{margin-left:-18px;margin-right:-18px}
+  .hero::after{left:0;right:0;width:auto;margin-left:0}
+  .hero::before{left:0;right:0}
+  .hand>img{mix-blend-mode:normal}
+  .pcard{box-shadow:0 18px 30px -18px rgba(80,30,0,.5)}
+  .pcard.on{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--o),0 20px 34px -16px rgba(255,107,0,.5)}
+  .card,.plan,.tc,.case{box-shadow:0 10px 24px -18px rgba(80,30,0,.35)}
+  .marqs,.tech-m{-webkit-mask:none;mask:none}
+  .rv{transition:opacity .7s var(--ease),transform .7s var(--ease)!important}
+  .marq,.row-t{will-change:transform}
+}
 </style>
 </head>
 <body>
@@ -1230,7 +1246,7 @@ html,body{overflow-x:clip!important}
 <header class="nav" id="nav">
   <div class="nav-in">
     <div class="pill">
-      <a class="logo" href="#" aria-label="Agência Pluma — início"><img src="assets/logo-pluma.png" alt="Agência Pluma"></a>
+      <a class="logo" href="#" aria-label="Agência Pluma — início"><img src="assets/logo-pluma.webp" alt="Agência Pluma"></a>
       <nav class="links">
         <a href="#servicos">Serviços</a>
         <a href="#ia">IA de Atendimento</a>
@@ -1256,14 +1272,14 @@ html,body{overflow-x:clip!important}
 
 <!-- ===================== HERO ===================== -->
 <section class="hero">
-  <div class="hbg"><img src="assets/img/hero-bg.jpg" alt="" onload="this.parentElement.classList.add('on')" onerror="this.remove()"></div>
+  <div class="hbg"><img src="assets/img/hero-bg.webp" alt="" onload="this.parentElement.classList.add('on')" onerror="this.remove()"></div>
   <div class="wrap" style="max-width:1180px">
     <div class="proof rv">
       <div class="avs">
-        <div class="slot" style="background:#FF6B00"><span class="fb"></span><img src="assets/img/avatar-1.png" alt="" onerror="this.remove()"></div>
-        <div class="slot" style="background:#E05500"><span class="fb"></span><img src="assets/img/avatar-2.png" alt="" onerror="this.remove()"></div>
-        <div class="slot" style="background:#FFB36B"><span class="fb"></span><img src="assets/img/avatar-3.png" alt="" onerror="this.remove()"></div>
-        <div class="slot" style="background:#7A3A0A"><span class="fb"></span><img src="assets/img/avatar-4.png" alt="" onerror="this.remove()"></div>
+        <div class="slot" style="background:#FF6B00"><span class="fb"></span><img src="assets/img/avatar-1.webp" alt="" onerror="this.remove()"></div>
+        <div class="slot" style="background:#E05500"><span class="fb"></span><img src="assets/img/avatar-2.webp" alt="" onerror="this.remove()"></div>
+        <div class="slot" style="background:#FFB36B"><span class="fb"></span><img src="assets/img/avatar-3.webp" alt="" onerror="this.remove()"></div>
+        <div class="slot" style="background:#7A3A0A"><span class="fb"></span><img src="assets/img/avatar-4.webp" alt="" onerror="this.remove()"></div>
       </div>
       + 120 empresas atendidas
     </div>
@@ -1278,10 +1294,10 @@ html,body{overflow-x:clip!important}
     <div class="fan" id="fan">
       <svg class="barbs" id="barbs" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
       <div class="fan-t" id="fanT"></div>
-      <div class="fan-ntf"><div class="app-ic"><img src="assets/pluma-icone.png" alt=""></div><div>Sua IA fechou <b>R$ 12.480</b> em vendas hoje enquanto você dormia.</div></div>
+      <div class="fan-ntf"><div class="app-ic"><img src="assets/pluma-icone.webp" alt=""></div><div>Sua IA fechou <b>R$ 12.480</b> em vendas hoje enquanto você dormia.</div></div>
       <div class="fan-chip k1"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><div><b>1.284</b><small>clientes atendidos hoje</small></div></div>
       <div class="fan-chip k2"><i style="background:#16A34A"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><b>4 segundos</b><small>tempo de resposta</small></div></div>
-      <img class="fan-mas" src="assets/img/mascote-pluma.png" alt="" onerror="this.remove()">
+      <img class="fan-mas" src="assets/img/mascote-pluma.webp" alt="" onerror="this.remove()">
       <div class="fan-dots" id="fanDots"></div>
     </div>
 
@@ -1297,7 +1313,7 @@ html,body{overflow-x:clip!important}
     <div class="head rv"><div><span class="eyebrow">Serviços</span><h2>Pare de perder tempo e clientes com processos manuais.</h2></div></div>
     <div class="bento">
       <div class="card s6 pc rv">
-        <img class="pcimg" src="assets/img/servico-1.jpg" alt="" onerror="this.src='assets/img/case-extra.png';this.onerror=null">
+        <img loading="lazy" decoding="async" class="pcimg" src="assets/img/servico-1.webp" alt="" onerror="this.src='assets/img/case-extra.webp';this.onerror=null">
         <div class="pc-ui stack"><span><i><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M5 12l5 5L20 7"/></svg></i>Site no ar</span><span><i><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M5 12l5 5L20 7"/></svg></i>Sistema integrado</span><span><i><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M5 12l5 5L20 7"/></svg></i>IA atendendo 24h</span></div>
         <div class="pc-txt"><h3>Do site ao sistema, tudo em um só lugar</h3><p>Design, desenvolvimento e IA com um único time — sem precisar caçar vários fornecedores.</p></div>
       </div>
@@ -1314,7 +1330,7 @@ html,body{overflow-x:clip!important}
         <h3>Acompanhe cada etapa do seu projeto</h3>
       </div>
       <div class="card s3 pc rv">
-        <img class="pcimg" src="assets/img/servico-2.jpg" alt="" onerror="this.src='assets/img/foto-whatsapp.png';this.onerror=null">
+        <img loading="lazy" decoding="async" class="pcimg" src="assets/img/servico-2.webp" alt="" onerror="this.src='assets/img/foto-whatsapp.webp';this.onerror=null">
         <div class="pc-ui"><div class="chan" id="chan">
           <div class="ch"><i style="background:#25D366"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></i>WhatsApp<em>24h on</em></div>
           <div class="ch"><i style="background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.45" cy="6.55" r="1.2" fill="#fff" stroke="none"/></svg></i>Instagram<em>Direct</em></div>
@@ -1343,8 +1359,8 @@ html,body{overflow-x:clip!important}
         <h3>Leads em tempo real</h3>
       </div>
       <div class="card s6 pc rv">
-        <img class="pcimg" src="assets/img/servico-3.jpg" alt="" style="object-position:70% 0%" onerror="this.src='assets/img/case-1.png';this.onerror=null">
-        <div class="pc-ui" style="justify-content:flex-start;align-items:center"><div class="ins ins-sm"><div class="app-ic"><img src="assets/pluma-icone.png" alt=""></div><div>A IA identificou <b>18 clientes</b> prontos para comprar hoje. Quer que eu chame?</div></div></div>
+        <img loading="lazy" decoding="async" class="pcimg" src="assets/img/servico-3.webp" alt="" style="object-position:70% 0%" onerror="this.src='assets/img/case-1.webp';this.onerror=null">
+        <div class="pc-ui" style="justify-content:flex-start;align-items:center"><div class="ins ins-sm"><div class="app-ic"><img loading="lazy" decoding="async" src="assets/pluma-icone.webp" alt=""></div><div>A IA identificou <b>18 clientes</b> prontos para comprar hoje. Quer que eu chame?</div></div></div>
         <div class="pc-txt"><h3>Insights com IA para decidir melhor</h3><p>Seus dados viram recomendações práticas: quem chamar, o que oferecer e onde está o gargalo do atendimento.</p></div>
       </div>
     </div>
@@ -1359,19 +1375,19 @@ html,body{overflow-x:clip!important}
       <a class="btn btn-o" href="#contato"><svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg>Quero uma IA assim</a>
     </div>
     <div class="phones">
-      <div class="phc open rv" data-chat="0"><img class="phbg" src="assets/img/cel-bg-1.jpg" alt="" onerror="this.remove()"><div class="phone"><div class="scr"><div class="isl"></div><div class="sbar"><span>9:41</span><span>●●● ▮</span></div>
-        <div class="phb"><div class="slot b5"><span class="fb"></span><img src="assets/img/obj-calendario.png" alt="" onerror="this.remove()"></div><div class="q-b">Tem horário amanhã?</div><div class="hint">Clique e descubra</div></div><div class="chat"></div></div></div></div>
-      <div class="phc open rv" data-chat="1"><img class="phbg" src="assets/img/cel-bg-2.jpg" alt="" onerror="this.remove()"><div class="phone"><div class="scr"><div class="isl"></div><div class="sbar"><span>9:41</span><span>●●● ▮</span></div>
-        <div class="phb"><div class="slot b4"><span class="fb"></span><img src="assets/img/obj-caixa.png" alt="" onerror="this.remove()"></div><div class="q-b">Cadê o meu pedido?</div><div class="hint">Clique e descubra</div></div><div class="chat"></div></div></div></div>
-      <div class="phc open rv" data-chat="2"><img class="phbg" src="assets/img/cel-bg-3.jpg" alt="" onerror="this.remove()"><div class="phone"><div class="scr"><div class="isl"></div><div class="sbar"><span>9:41</span><span>●●● ▮</span></div>
-        <div class="phb"><div class="slot b1"><span class="fb"></span><img src="assets/img/obj-casa.png" alt="" onerror="this.remove()"></div><div class="q-b">Quanto custa o aluguel?</div><div class="hint">Clique e descubra</div></div><div class="chat"></div></div></div></div>
+      <div class="phc open rv" data-chat="0"><img loading="lazy" decoding="async" class="phbg" src="assets/img/cel-bg-1.webp" alt="" onerror="this.remove()"><div class="phone"><div class="scr"><div class="isl"></div><div class="sbar"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="phb"><div class="slot b5"><span class="fb"></span><img loading="lazy" decoding="async" src="assets/img/obj-calendario.webp" alt="" onerror="this.remove()"></div><div class="q-b">Tem horário amanhã?</div><div class="hint">Clique e descubra</div></div><div class="chat"></div></div></div></div>
+      <div class="phc open rv" data-chat="1"><img loading="lazy" decoding="async" class="phbg" src="assets/img/cel-bg-2.webp" alt="" onerror="this.remove()"><div class="phone"><div class="scr"><div class="isl"></div><div class="sbar"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="phb"><div class="slot b4"><span class="fb"></span><img loading="lazy" decoding="async" src="assets/img/obj-caixa.webp" alt="" onerror="this.remove()"></div><div class="q-b">Cadê o meu pedido?</div><div class="hint">Clique e descubra</div></div><div class="chat"></div></div></div></div>
+      <div class="phc open rv" data-chat="2"><img loading="lazy" decoding="async" class="phbg" src="assets/img/cel-bg-3.webp" alt="" onerror="this.remove()"><div class="phone"><div class="scr"><div class="isl"></div><div class="sbar"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="phb"><div class="slot b1"><span class="fb"></span><img loading="lazy" decoding="async" src="assets/img/obj-casa.webp" alt="" onerror="this.remove()"></div><div class="q-b">Quanto custa o aluguel?</div><div class="hint">Clique e descubra</div></div><div class="chat"></div></div></div></div>
     </div>
   </div>
 </section>
 
 <!-- ===================== DARK / PLATAFORMA ===================== -->
 <section class="dark" id="plataforma">
-  <div class="pbg"><img id="pbgimg" src="assets/img/bg-plataforma.jpg" alt="" onload="this.closest('.dark').classList.add('has-bg')" onerror="this.remove()"></div><div class="pshade"></div><div class="pgrid"></div><div class="beam l"></div><div class="beam r"></div><div class="pbot"></div>
+  <div class="pbg"><img loading="lazy" decoding="async" id="pbgimg" src="assets/img/bg-plataforma.webp" alt="" onload="this.closest('.dark').classList.add('has-bg')" onerror="this.remove()"></div><div class="pshade"></div><div class="pgrid"></div><div class="beam l"></div><div class="beam r"></div><div class="pbot"></div>
   <div class="wrap c">
     <span class="eyebrow rv" style="justify-content:center">Experiência completa</span>
     <h2 class="rv">Site, sistema e IA. Uma só agência.</h2>
@@ -1386,7 +1402,7 @@ html,body{overflow-x:clip!important}
     <div class="mock" id="mock"><div class="mock-in">
       <div class="desk">
         <aside class="side">
-          <img src="assets/logo-pluma.png" alt="">
+          <img loading="lazy" decoding="async" src="assets/logo-pluma.webp" alt="">
           <p>Principal</p>
           <a class="on"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x='3' y='3' width='7' height='7' rx='1.5'/><rect x='14' y='3' width='7' height='7' rx='1.5'/><rect x='3' y='14' width='7' height='7' rx='1.5'/><rect x='14' y='14' width='7' height='7' rx='1.5'/></svg>Visão geral</a><a><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M21 12a9 9 0 0 1-13.2 8L3 21l1.1-4.6A9 9 0 1 1 21 12z'/></svg>Atendimentos</a><a><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx='12' cy='12' r='9'/><circle cx='12' cy='12' r='4'/></svg>Leads</a><a><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M3 17l6-6 4 4 8-8'/></svg>Vendas</a><a><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx='9' cy='8' r='4'/><path d='M2 21c0-4 3-6 7-6s7 2 7 6'/></svg>Clientes</a>
           <p>Automação</p>
@@ -1418,9 +1434,9 @@ html,body{overflow-x:clip!important}
         <div class="bub r">Pode sim!</div>
         <div class="bub">✦ Enviado! Qualquer dúvida estou aqui</div>
       </div></div>
-    </div><img class="pfg" src="assets/img/fg-plataforma.png" alt="" onerror="this.remove()"><div class="fade"></div></div>
+    </div><img loading="lazy" decoding="async" class="pfg" src="assets/img/fg-plataforma.webp" alt="" onerror="this.remove()"><div class="fade"></div></div>
     <!-- visual só do celular: a mesma cena do PC, recortada -->
-    <div class="mplat"><img class="mcena" src="assets/img/plataforma-cena-mobile.jpg" alt="Painel da Agência Pluma no computador e no celular"></div>
+    <div class="mplat"><img loading="lazy" decoding="async" class="mcena" src="assets/img/plataforma-cena-mobile.webp" alt="Painel da Agência Pluma no computador e no celular"></div>
   </div>
 </section>
 
@@ -1429,13 +1445,13 @@ html,body{overflow-x:clip!important}
   <div class="wrap">
     <div class="row">
       <div class="vis rv">
-        <img class="visbg" src="assets/img/bg-processo.jpg" alt=""><div class="vphone"><div class="scr"><div class="isl"></div>
+        <img loading="lazy" decoding="async" class="visbg" src="assets/img/bg-processo.webp" alt=""><div class="vphone"><div class="scr"><div class="isl"></div>
           <div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:16px">Seu projeto</b><span style="font-size:11px;color:var(--mut)">Semana 3</span></div>
           <div class="ring" id="ring" style="--p:0"><div><span><b id="ringv">0%</b>concluído</span></div></div>
-          <div class="stp ok"><i class="gi"><img src="assets/img/gl-diagnostico.jpg" alt=""></i>Diagnóstico<em>Feito</em></div>
-          <div class="stp ok"><i class="gi"><img src="assets/img/gl-design.jpg" alt=""></i>Design aprovado<em>Feito</em></div>
-          <div class="stp now"><i class="gi"><img src="assets/img/gl-dev.jpg" alt=""></i>Desenvolvimento<em>Agora</em></div>
-          <div class="stp"><i class="gi"><img src="assets/img/gl-lancamento.jpg" alt=""></i>Lançamento<em>Sexta</em></div>
+          <div class="stp ok"><i class="gi"><img loading="lazy" decoding="async" src="assets/img/gl-diagnostico.webp" alt=""></i>Diagnóstico<em>Feito</em></div>
+          <div class="stp ok"><i class="gi"><img loading="lazy" decoding="async" src="assets/img/gl-design.webp" alt=""></i>Design aprovado<em>Feito</em></div>
+          <div class="stp now"><i class="gi"><img loading="lazy" decoding="async" src="assets/img/gl-dev.webp" alt=""></i>Desenvolvimento<em>Agora</em></div>
+          <div class="stp"><i class="gi"><img loading="lazy" decoding="async" src="assets/img/gl-lancamento.webp" alt=""></i>Lançamento<em>Sexta</em></div>
         </div></div>
       </div>
       <div class="rv">
@@ -1446,21 +1462,21 @@ html,body{overflow-x:clip!important}
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>Escopo, prazo e investimento definidos antes de começar.</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Entregas semanais para você testar e opinar.</li>
         </ul>
-        <a class="vlink" href="#contato"><span class="vthumb slot"><img src="assets/img/foto-video.png" alt="" onerror="this.remove()"></span>Agende uma demonstração</a>
+        <a class="vlink" href="#contato"><span class="vthumb slot"><img loading="lazy" decoding="async" src="assets/img/foto-video.webp" alt="" onerror="this.remove()"></span>Agende uma demonstração</a>
       </div>
     </div>
 
     <div class="row rev">
       <div class="vis rv">
-        <img class="visbg" src="assets/img/bg-seguranca.jpg" alt=""><div class="conn"><img src="assets/logo-pluma.png" alt=""><b>Conectando seus sistemas</b><div class="pct" id="pct">0%</div><div class="bar"><i style="--w:86%"></i></div><small>Dados criptografados de ponta a ponta. Nada sai do seu controle.</small></div>
-        <div class="tile gtile" style="top:11%;left:10%"><img src="assets/img/gl-whatsapp.jpg" alt="WhatsApp"></div>
-        <div class="tile sm gtile" style="top:34%;left:5%;animation-delay:-2s"><img src="assets/img/gl-site.jpg" alt="Site"></div>
-        <div class="tile gtile" style="top:54%;left:6%;animation-delay:-4s"><img src="assets/img/gl-instagram.jpg" alt="Instagram"></div>
-        <div class="tile sm gtile" style="top:80%;left:5%;animation-delay:-1s"><img src="assets/img/gl-crm.jpg" alt="CRM"></div>
-        <div class="tile gtile" style="top:9%;right:11%;animation-delay:-3s"><img src="assets/img/gl-email.jpg" alt="E-mail"></div>
-        <div class="tile sm gtile" style="top:36%;right:6%;animation-delay:-5s"><img src="assets/img/gl-pagamento.jpg" alt="Pagamentos"></div>
-        <div class="tile gtile" style="top:56%;right:6%;animation-delay:-2.5s"><img src="assets/img/gl-agenda.jpg" alt="Agenda"></div>
-        <div class="tile sm gtile" style="top:80%;right:5%;animation-delay:-3.5s"><img src="assets/img/gl-carrinho.jpg" alt="Loja"></div>
+        <img loading="lazy" decoding="async" class="visbg" src="assets/img/bg-seguranca.webp" alt=""><div class="conn"><img loading="lazy" decoding="async" src="assets/logo-pluma.webp" alt=""><b>Conectando seus sistemas</b><div class="pct" id="pct">0%</div><div class="bar"><i style="--w:86%"></i></div><small>Dados criptografados de ponta a ponta. Nada sai do seu controle.</small></div>
+        <div class="tile gtile" style="top:11%;left:10%"><img loading="lazy" decoding="async" src="assets/img/gl-whatsapp.webp" alt="WhatsApp"></div>
+        <div class="tile sm gtile" style="top:34%;left:5%;animation-delay:-2s"><img loading="lazy" decoding="async" src="assets/img/gl-site.webp" alt="Site"></div>
+        <div class="tile gtile" style="top:54%;left:6%;animation-delay:-4s"><img loading="lazy" decoding="async" src="assets/img/gl-instagram.webp" alt="Instagram"></div>
+        <div class="tile sm gtile" style="top:80%;left:5%;animation-delay:-1s"><img loading="lazy" decoding="async" src="assets/img/gl-crm.webp" alt="CRM"></div>
+        <div class="tile gtile" style="top:9%;right:11%;animation-delay:-3s"><img loading="lazy" decoding="async" src="assets/img/gl-email.webp" alt="E-mail"></div>
+        <div class="tile sm gtile" style="top:36%;right:6%;animation-delay:-5s"><img loading="lazy" decoding="async" src="assets/img/gl-pagamento.webp" alt="Pagamentos"></div>
+        <div class="tile gtile" style="top:56%;right:6%;animation-delay:-2.5s"><img loading="lazy" decoding="async" src="assets/img/gl-agenda.webp" alt="Agenda"></div>
+        <div class="tile sm gtile" style="top:80%;right:5%;animation-delay:-3.5s"><img loading="lazy" decoding="async" src="assets/img/gl-carrinho.webp" alt="Loja"></div>
       </div>
       <div class="rv">
         <span class="eyebrow">Segurança e integrações</span>
@@ -1472,14 +1488,14 @@ html,body{overflow-x:clip!important}
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 18a5 5 0 1 1 .5-10A6 6 0 0 1 19 9a4.5 4.5 0 0 1-1 9z"/></svg>Hospedagem em nuvem</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Backups automáticos</li>
         </ul>
-        <a class="vlink" href="#faq"><span class="vthumb slot"><img src="assets/img/foto-seguranca.png" alt="" onerror="this.remove()"></span>Como protegemos seus dados</a>
+        <a class="vlink" href="#faq"><span class="vthumb slot"><img loading="lazy" decoding="async" src="assets/img/foto-seguranca.webp" alt="" onerror="this.remove()"></span>Como protegemos seus dados</a>
       </div>
     </div>
 
     <div class="row">
       <div class="vis rv">
         <div class="vphone dk"><div class="scr"><div class="isl"></div>
-          <div style="display:flex;align-items:center;gap:9px;padding-bottom:10px;border-bottom:1px solid #222"><div class="app-ic" style="width:30px;height:30px;border-radius:50%"><img src="assets/pluma-icone.png" alt="" style="width:16px"></div><div style="font-size:13px;font-weight:700">Clínica Sorriso<small style="display:block;font-weight:500;color:#25D366;font-size:10.5px">online</small></div></div>
+          <div style="display:flex;align-items:center;gap:9px;padding-bottom:10px;border-bottom:1px solid #222"><div class="app-ic" style="width:30px;height:30px;border-radius:50%"><img loading="lazy" decoding="async" src="assets/pluma-icone.webp" alt="" style="width:16px"></div><div style="font-size:13px;font-weight:700">Clínica Sorriso<small style="display:block;font-weight:500;color:#25D366;font-size:10.5px">online</small></div></div>
           <div class="wa-msg out">Oi, vocês fazem clareamento? Quanto fica?<small>21:47 ✓✓</small></div>
           <div class="wa-msg in">Olá! Fazemos sim! O clareamento a laser sai por R$ 890 em até 6x. Quer agendar uma avaliação gratuita?<small>21:47</small></div>
           <div class="wa-msg out">Quero! Pode ser sábado?<small>21:48 ✓✓</small></div>
@@ -1495,7 +1511,7 @@ html,body{overflow-x:clip!important}
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 0 1-13.2 8L3 21l1.1-4.6A9 9 0 1 1 21 12z"/></svg>Responde em segundos, 24 horas por dia.</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Agenda, cobra e faz follow-up sozinha.</li>
         </ul>
-        <a class="vlink" href="#ia"><span class="vthumb slot"><img src="assets/img/foto-whatsapp.png" alt="" onerror="this.remove()"></span>Teste a IA aqui no site</a>
+        <a class="vlink" href="#ia"><span class="vthumb slot"><img loading="lazy" decoding="async" src="assets/img/foto-whatsapp.webp" alt="" onerror="this.remove()"></span>Teste a IA aqui no site</a>
       </div>
     </div>
   </div>
@@ -1519,19 +1535,19 @@ html,body{overflow-x:clip!important}
     <p class="lead rv" style="text-align:center;margin:12px auto 0;max-width:560px">Cada empresa é única. Por isso, todo projeto começa com um diagnóstico gratuito e uma proposta feita para você.</p>
     <div class="plans">
       <div class="plan rv">
-        <div class="pico slot b1"><img src="assets/img/polaroid-site.png" alt="" onerror="this.remove()"></div>
+        <div class="pico slot b1"><img loading="lazy" decoding="async" src="assets/img/polaroid-site.webp" alt="" onerror="this.remove()"></div>
         <h3>Sites e Landing Pages</h3><p class="d">Presença digital profissional que transforma visita em cliente.</p>
         <ul class="pf"><li>Design exclusivo e responsivo</li><li>SEO e velocidade otimizados</li><li>Integração com WhatsApp e formulários</li><li>Pronto para anúncios</li></ul>
         <a class="btn btn-o" href="#contato">Solicitar orçamento →</a><p class="sub">Orçamento sob consulta</p>
       </div>
       <div class="plan hot rv">
-        <div class="pico slot b4"><img src="assets/img/polaroid-ia.png" alt="" onerror="this.remove()"></div>
+        <div class="pico slot b4"><img loading="lazy" decoding="async" src="assets/img/polaroid-ia.webp" alt="" onerror="this.remove()"></div>
         <h3>IA de Atendimento</h3><p class="d">Atendimento 24h no WhatsApp, Instagram e no seu site.</p>
         <ul class="pf"><li>IA treinada com os dados do seu negócio</li><li>Agendamentos e qualificação de leads</li><li>Transferência para atendente humano</li><li>Painel com relatórios</li></ul>
         <a class="btn btn-o" href="#contato"><svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg>Quero minha IA</a><p class="sub">Orçamento sob consulta</p>
       </div>
       <div class="plan rv">
-        <div class="pico slot b5"><img src="assets/img/polaroid-saas.png" alt="" onerror="this.remove()"></div>
+        <div class="pico slot b5"><img loading="lazy" decoding="async" src="assets/img/polaroid-saas.webp" alt="" onerror="this.remove()"></div>
         <h3>Softwares e SaaS</h3><p class="d">Sistemas, apps e plataformas sob medida para escalar.</p>
         <ul class="pf"><li>Protótipo navegável antes do código</li><li>Web, mobile e painel administrativo</li><li>Pagamentos, assinaturas e APIs</li><li>Suporte e evolução contínua</li></ul>
         <a class="btn btn-o" href="#contato">Falar com especialista →</a><p class="sub">Orçamento sob consulta</p>
@@ -1551,12 +1567,12 @@ html,body{overflow-x:clip!important}
         <p class="sub2">A gente responde tudo — sem letras miúdas e sem enrolação.</p>
         <a class="btn btn-o" href="#contato"><svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg>Solicitar orçamento</a>
         <div class="hand">
-          <div class="glass"><img src="assets/pluma-icone.png" alt=""></div>
-          <img src="assets/img/mao-pluma.jpg" alt="Mão segurando o ícone da Agência Pluma" onload="this.previousElementSibling.remove()" onerror="this.remove()">
+          <div class="glass"><img loading="lazy" decoding="async" src="assets/pluma-icone.webp" alt=""></div>
+          <img loading="lazy" decoding="async" src="assets/img/mao-pluma.webp" alt="Mão segurando o ícone da Agência Pluma" onload="this.previousElementSibling.remove()" onerror="this.remove()">
         </div>
         <a class="contact" href="https://wa.me/5500000000000" target="_blank" rel="noopener">
-          <div class="slot"><img src="assets/img/foto-atendente.png" alt="" onerror="this.remove()"></div>
-          <span><div class="app-ic"><img src="assets/pluma-icone.png" alt=""></div>Clique aqui e fale conosco</span>
+          <div class="slot"><img loading="lazy" decoding="async" src="assets/img/foto-atendente.webp" alt="" onerror="this.remove()"></div>
+          <span><div class="app-ic"><img loading="lazy" decoding="async" src="assets/pluma-icone.webp" alt=""></div>Clique aqui e fale conosco</span>
         </a>
       </div>
       <div class="rv" id="faqlist">
@@ -1584,11 +1600,11 @@ html,body{overflow-x:clip!important}
           <a class="btn fin-b1" href="#" data-orc><svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg>Solicitar orçamento</a>
           <a class="btn fin-b2" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20com%20a%20Ag%C3%AAncia%20Pluma" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Falar no WhatsApp</a>
         </div>
-        <div class="fin-proof"><div class="avs"><div class="slot"><img src="assets/img/avatar-1.png" alt=""></div><div class="slot"><img src="assets/img/avatar-2.png" alt=""></div><div class="slot"><img src="assets/img/avatar-3.png" alt=""></div><div class="slot"><img src="assets/img/avatar-4.png" alt=""></div></div><span>+120 empresas já ficaram mais leves</span></div>
+        <div class="fin-proof"><div class="avs"><div class="slot"><img loading="lazy" decoding="async" src="assets/img/avatar-1.webp" alt=""></div><div class="slot"><img loading="lazy" decoding="async" src="assets/img/avatar-2.webp" alt=""></div><div class="slot"><img loading="lazy" decoding="async" src="assets/img/avatar-3.webp" alt=""></div><div class="slot"><img loading="lazy" decoding="async" src="assets/img/avatar-4.webp" alt=""></div></div><span>+120 empresas já ficaram mais leves</span></div>
       </div>
       <div class="fin-r">
         <div class="fin-glow"></div>
-        <img class="fin-mas" src="assets/img/mascote-pluma.png" alt="" onerror="this.src='assets/pluma-icone.png'">
+        <img loading="lazy" decoding="async" class="fin-mas" src="assets/img/mascote-pluma.webp" alt="" onerror="this.src='assets/pluma-icone.webp'">
         <div class="fin-chip k1"><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M5 12l5 5L20 7"/></svg></i>Diagnóstico gratuito</div>
         <div class="fin-chip k2"><i class="o"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i>Resposta em até 24h</div>
       </div>
@@ -1601,9 +1617,9 @@ html,body{overflow-x:clip!important}
   <div class="wrap">
     <div class="head rv"><div><span class="eyebrow">Cases</span><h2>Projetos que estão no ar e funcionando</h2></div><a class="btn btn-g btn-sm" href="#contato">Ver todos</a></div>
     <div class="cases">
-      <a class="case rv" href="#contato"><div class="slot" style="background:linear-gradient(135deg,#DDF3FF,#B5E0FA)"><span class="fb"></span><img src="assets/img/case-1.png" alt="" onerror="this.remove()"><span class="tag">IA de atendimento</span></div><h3>Clínica reduziu as faltas pela metade com agendamento automático</h3></a>
-      <a class="case rv" href="#contato"><div class="slot" style="background:linear-gradient(135deg,#FFE9D6,#FFCFA3)"><span class="fb"></span><img src="assets/img/case-2.png" alt="" onerror="this.remove()"><span class="tag">E-commerce</span></div><h3>Loja online que triplicou as vendas com site novo e automações</h3></a>
-      <a class="case rv" href="#contato"><div class="slot" style="background:linear-gradient(135deg,#E9F8D9,#C9EDA8)"><span class="fb"></span><img src="assets/img/case-3.png" alt="" onerror="this.remove()"><span class="tag">SaaS</span></div><h3>Do zero aos primeiros assinantes: o lançamento de uma plataforma</h3></a>
+      <a class="case rv" href="#contato"><div class="slot" style="background:linear-gradient(135deg,#DDF3FF,#B5E0FA)"><span class="fb"></span><img loading="lazy" decoding="async" src="assets/img/case-1.webp" alt="" onerror="this.remove()"><span class="tag">IA de atendimento</span></div><h3>Clínica reduziu as faltas pela metade com agendamento automático</h3></a>
+      <a class="case rv" href="#contato"><div class="slot" style="background:linear-gradient(135deg,#FFE9D6,#FFCFA3)"><span class="fb"></span><img loading="lazy" decoding="async" src="assets/img/case-2.webp" alt="" onerror="this.remove()"><span class="tag">E-commerce</span></div><h3>Loja online que triplicou as vendas com site novo e automações</h3></a>
+      <a class="case rv" href="#contato"><div class="slot" style="background:linear-gradient(135deg,#E9F8D9,#C9EDA8)"><span class="fb"></span><img loading="lazy" decoding="async" src="assets/img/case-3.webp" alt="" onerror="this.remove()"><span class="tag">SaaS</span></div><h3>Do zero aos primeiros assinantes: o lançamento de uma plataforma</h3></a>
     </div>
 
     <div class="news rv">
@@ -1617,7 +1633,7 @@ html,body{overflow-x:clip!important}
 <footer class="foot">
   <div class="wrap">
     <div class="ft">
-      <div class="l"><img src="assets/logo-pluma-branca.png" alt="Agência Pluma"><p>Sites, SaaS, softwares e IAs de atendimento que trabalham pelo seu negócio — leves como uma pluma.</p></div>
+      <div class="l"><img loading="lazy" decoding="async" src="assets/logo-pluma-branca.webp" alt="Agência Pluma"><p>Sites, SaaS, softwares e IAs de atendimento que trabalham pelo seu negócio — leves como uma pluma.</p></div>
       <a class="btn btn-w btn-sm" href="#" id="totop">Voltar ao topo ↑</a>
     </div>
     <div class="fg">
@@ -1643,9 +1659,9 @@ html,body{overflow-x:clip!important}
 <div class="lf" id="lf" aria-hidden="true">
   <div class="lf-bg" data-close></div>
   <div class="lf-card" role="dialog" aria-modal="true" aria-labelledby="lfT">
-    <img class="lf-mas" src="assets/img/mascote-pluma.png" alt="" onerror="this.remove()">
+    <img loading="lazy" decoding="async" class="lf-mas" src="assets/img/mascote-pluma.webp" alt="" onerror="this.remove()">
     <div class="lf-top">
-      <div class="lf-brand"><img src="assets/pluma-icone.png" alt="">Agência Pluma</div>
+      <div class="lf-brand"><img loading="lazy" decoding="async" src="assets/pluma-icone.webp" alt="">Agência Pluma</div>
       <div class="lf-prog"><i id="lfBar"></i></div>
       <span class="lf-count" id="lfCount">1 de 3</span>
       <button class="lf-x" data-close aria-label="Fechar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
@@ -1657,12 +1673,12 @@ html,body{overflow-x:clip!important}
           <h3 id="lfT">O que vamos criar juntos?</h3>
           <p class="lf-sub">Escolha uma ou mais opções.</p>
           <div class="lf-opts" id="lfOpts">
-            <button type="button" class="lf-opt" data-v="Site / Landing page"><span class="im b1"><img src="assets/img/form-site.jpg" alt="" onerror="this.src='assets/img/obj-megafone.png';this.onerror=null"></span><b>Site</b><small>Presença que vende</small><i class="ck"></i></button>
-            <button type="button" class="lf-opt" data-v="IA de atendimento"><span class="im b4"><img src="assets/img/form-ia.jpg" alt="" onerror="this.src='assets/img/obj-chat.png';this.onerror=null"></span><b>IA de atendimento</b><small>WhatsApp e Insta 24h</small><i class="ck"></i></button>
-            <button type="button" class="lf-opt" data-v="Software / SaaS"><span class="im b5"><img src="assets/img/form-saas.jpg" alt="" onerror="this.src='assets/img/obj-foguete.png';this.onerror=null"></span><b>Software / SaaS</b><small>Sistema sob medida</small><i class="ck"></i></button>
-            <button type="button" class="lf-opt" data-v="Aplicativo"><span class="im b2"><img src="assets/img/form-app.jpg" alt="" onerror="this.src='assets/img/obj-calendario.png';this.onerror=null"></span><b>Aplicativo</b><small>iOS e Android</small><i class="ck"></i></button>
-            <button type="button" class="lf-opt" data-v="Automações"><span class="im b3"><img src="assets/img/form-automacao.jpg" alt="" onerror="this.src='assets/img/obj-moedas.png';this.onerror=null"></span><b>Automações</b><small>Menos trabalho manual</small><i class="ck"></i></button>
-            <button type="button" class="lf-opt" data-v="Dashboard"><span class="im b6"><img src="assets/img/form-dashboard.jpg" alt="" onerror="this.src='assets/img/obj-lupa.png';this.onerror=null"></span><b>Dashboard</b><small>Dados em tempo real</small><i class="ck"></i></button>
+            <button type="button" class="lf-opt" data-v="Site / Landing page"><span class="im b1"><img loading="lazy" decoding="async" src="assets/img/form-site.webp" alt="" onerror="this.src='assets/img/obj-megafone.webp';this.onerror=null"></span><b>Site</b><small>Presença que vende</small><i class="ck"></i></button>
+            <button type="button" class="lf-opt" data-v="IA de atendimento"><span class="im b4"><img loading="lazy" decoding="async" src="assets/img/form-ia.webp" alt="" onerror="this.src='assets/img/obj-chat.webp';this.onerror=null"></span><b>IA de atendimento</b><small>WhatsApp e Insta 24h</small><i class="ck"></i></button>
+            <button type="button" class="lf-opt" data-v="Software / SaaS"><span class="im b5"><img loading="lazy" decoding="async" src="assets/img/form-saas.webp" alt="" onerror="this.src='assets/img/obj-foguete.webp';this.onerror=null"></span><b>Software / SaaS</b><small>Sistema sob medida</small><i class="ck"></i></button>
+            <button type="button" class="lf-opt" data-v="Aplicativo"><span class="im b2"><img loading="lazy" decoding="async" src="assets/img/form-app.webp" alt="" onerror="this.src='assets/img/obj-calendario.webp';this.onerror=null"></span><b>Aplicativo</b><small>iOS e Android</small><i class="ck"></i></button>
+            <button type="button" class="lf-opt" data-v="Automações"><span class="im b3"><img loading="lazy" decoding="async" src="assets/img/form-automacao.webp" alt="" onerror="this.src='assets/img/obj-moedas.webp';this.onerror=null"></span><b>Automações</b><small>Menos trabalho manual</small><i class="ck"></i></button>
+            <button type="button" class="lf-opt" data-v="Dashboard"><span class="im b6"><img loading="lazy" decoding="async" src="assets/img/form-dashboard.webp" alt="" onerror="this.src='assets/img/obj-lupa.webp';this.onerror=null"></span><b>Dashboard</b><small>Dados em tempo real</small><i class="ck"></i></button>
           </div>
         </section>
         <section class="lf-step" data-s="2">
@@ -1708,17 +1724,17 @@ html,body{overflow-x:clip!important}
 <div class="cw" id="cw">
   <div class="cw-panel" role="dialog" aria-label="Chat com a Agência Pluma">
     <div class="cw-h">
-      <div class="cw-av"><img src="assets/img/railana.jpg" alt="Railana, atendente da Agência Pluma" onerror="this.src='assets/img/pessoa-4.jpg'"><i></i></div>
+      <div class="cw-av"><img loading="lazy" decoding="async" src="assets/img/railana.webp" alt="Railana, atendente da Agência Pluma" onerror="this.src='assets/img/pessoa-4.webp'"><i></i></div>
       <div class="cw-who"><b>Railana</b><small>Agência Pluma · online agora</small></div>
       <button class="cw-x" id="cwX" aria-label="Fechar chat"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
     <div class="cw-body" id="cwBody"></div>
     <form class="cw-in" id="cwForm"><input id="cwText" placeholder="Escreva sua mensagem..." autocomplete="off" aria-label="Mensagem"><button aria-label="Enviar"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M3 20.5V14l10-2-10-2V3.5L22 12z"/></svg></button></form>
-    <div class="cw-foot"><img src="assets/pluma-icone.png" alt="">Atendimento Agência Pluma</div>
+    <div class="cw-foot"><img loading="lazy" decoding="async" src="assets/pluma-icone.webp" alt="">Atendimento Agência Pluma</div>
   </div>
   <div class="cw-tip" id="cwTip">Oi! Posso te ajudar com seu projeto?<button aria-label="Fechar aviso" id="cwTipX">×</button></div>
   <button class="cw-btn" id="cwBtn" aria-label="Abrir chat com a Railana">
-    <img src="assets/img/railana.jpg" alt="Railana, atendente da Agência Pluma" onerror="this.src='assets/img/pessoa-4.jpg'"><i class="cw-dot"></i>
+    <img loading="lazy" decoding="async" src="assets/img/railana.webp" alt="Railana, atendente da Agência Pluma" onerror="this.src='assets/img/pessoa-4.webp'"><i class="cw-dot"></i>
     <span class="cw-close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
   </button>
 </div>
@@ -1732,19 +1748,19 @@ const slot=(src,fb,cls='')=>`<div class="slot ${cls}"><span class="fb"></span><i
 
 /* scroll suave */
 let lenis=null;
-if(window.Lenis&&!reduce){lenis=new Lenis({duration:1.1,smoothWheel:true});(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());}
+if(window.Lenis&&!reduce&&!matchMedia('(pointer:coarse)').matches){lenis=new Lenis({duration:1.1,smoothWheel:true});(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());}
 $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length<2)return;const el=$(id);if(!el)return;e.preventDefault();$('#mnav').classList.remove('open');lenis?lenis.scrollTo(el,{offset:-80}):el.scrollIntoView({behavior:'smooth'})}));
 $('#totop').onclick=e=>{e.preventDefault();lenis?lenis.scrollTo(0):scrollTo({top:0,behavior:'smooth'})};
 $('#y').textContent=new Date().getFullYear();
 
 /* objetos 3D usados no site (troque/adicione imagens em assets/img) */
 const OBJ=[
- ['assets/img/polaroid-site.png','','b1'],['assets/img/polaroid-app.png','','b2'],['assets/img/polaroid-ia.png','','b4'],
- ['assets/img/polaroid-saas.png','','b5'],['assets/img/polaroid-dashboard.png','','b6'],['assets/img/polaroid-automacao.png','','b3'],
- ['assets/img/obj-foguete.png','','b5'],['assets/img/obj-calendario.png','','b2'],['assets/img/obj-cartao.png','','b1'],
- ['assets/img/obj-trofeu.png','','b6'],['assets/img/obj-megafone.png','','b4'],['assets/img/obj-cadeado.png','','b3'],
- ['assets/img/obj-caixa.png','','b5'],['assets/img/obj-casa.png','','b1'],['assets/img/obj-sacola.png','','b6'],['assets/img/obj-lupa.png','','b2'],
- ['assets/img/obj-chat.png','','b3'],['assets/img/obj-moedas.png','','b5']
+ ['assets/img/polaroid-site.webp','','b1'],['assets/img/polaroid-app.webp','','b2'],['assets/img/polaroid-ia.webp','','b4'],
+ ['assets/img/polaroid-saas.webp','','b5'],['assets/img/polaroid-dashboard.webp','','b6'],['assets/img/polaroid-automacao.webp','','b3'],
+ ['assets/img/obj-foguete.webp','','b5'],['assets/img/obj-calendario.webp','','b2'],['assets/img/obj-cartao.webp','','b1'],
+ ['assets/img/obj-trofeu.webp','','b6'],['assets/img/obj-megafone.webp','','b4'],['assets/img/obj-cadeado.webp','','b3'],
+ ['assets/img/obj-caixa.webp','','b5'],['assets/img/obj-casa.webp','','b1'],['assets/img/obj-sacola.webp','','b6'],['assets/img/obj-lupa.webp','','b2'],
+ ['assets/img/obj-chat.webp','','b3'],['assets/img/obj-moedas.webp','','b5']
 ];
 
 
@@ -1755,19 +1771,19 @@ $$('.ul').forEach(u=>{if(!u.closest('.rv'))io.observe(u)});
 
 /* ===== HERO: leque de pessoas (identidade Pluma) ===== */
 const ICO={cal:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/>',cart:'<path d="M6 6h15l-2 9H8L6 3H3"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/>',chat:'<path d="M21 12a9 9 0 0 1-13.2 8L3 21l1.1-4.6A9 9 0 1 1 21 12z"/>',bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',rocket:'<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M14 4c3-1 6-1 6-1s0 3-1 6l-7 7-5-5z"/><circle cx="15" cy="9" r="1.5"/>',up:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'};
-/* troque as fotos colocando pessoa-1.jpg ... pessoa-7.jpg em assets/img (enquanto não existirem, usa as fotos atuais) */
+/* troque as fotos colocando pessoa-1.webp ... pessoa-7.webp em assets/img (enquanto não existirem, usa as fotos atuais) */
 const PEOPLE=[
- ['pessoa-1.jpg','case-1.png','Clínicas','Agenda consultas 24h','cal'],
- ['pessoa-2.jpg','case-2.png','Lojas online','Site que vende sozinho','cart'],
- ['pessoa-3.jpg','foto-whatsapp.png','Delivery','Pedidos pelo WhatsApp','chat'],
- ['pessoa-4.jpg','foto-atendente.png','Atendimento','Resposta em 4 segundos','bolt'],
- ['pessoa-5.jpg','foto-video.png','Startups','SaaS do zero ao ar','rocket'],
- ['pessoa-6.jpg','case-3.png','Vendas','+38% em faturamento','up'],
- ['pessoa-7.jpg','case-extra.png','Gestão','Dashboards em tempo real','grid'],
- ['pessoa-8.jpg','foto-video.png','Academias','App de treinos e agenda','cal']
+ ['pessoa-1.webp','case-1.webp','Clínicas','Agenda consultas 24h','cal'],
+ ['pessoa-2.webp','case-2.webp','Lojas online','Site que vende sozinho','cart'],
+ ['pessoa-3.webp','foto-whatsapp.webp','Delivery','Pedidos pelo WhatsApp','chat'],
+ ['pessoa-4.webp','foto-atendente.webp','Atendimento','Resposta em 4 segundos','bolt'],
+ ['pessoa-5.webp','foto-video.webp','Startups','SaaS do zero ao ar','rocket'],
+ ['pessoa-6.webp','case-3.webp','Vendas','+38% em faturamento','up'],
+ ['pessoa-7.webp','case-extra.webp','Gestão','Dashboards em tempo real','grid'],
+ ['pessoa-8.webp','foto-video.webp','Academias','App de treinos e agenda','cal']
 ];
 (function(){const t=$('#fanT'),dots=$('#fanDots');if(!t)return;
- t.innerHTML=PEOPLE.map(([a,b,tag,txt,ic],i)=>`<div class="pcard" data-i="${i}"><img src="assets/img/${a}" alt="" onerror="this.src='assets/img/${b}';this.onerror=null"><span class="pc-tag">Para ${tag}</span><div class="pc-chip"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${ICO[ic]}</svg></i><b>${txt}</b></div></div>`).join('');
+ t.innerHTML=PEOPLE.map(([a,b,tag,txt,ic],i)=>`<div class="pcard" data-i="${i}"><img loading="lazy" decoding="async" src="assets/img/${a}" alt="" onerror="this.src='assets/img/${b}';this.onerror=null"><span class="pc-tag">Para ${tag}</span><div class="pc-chip"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${ICO[ic]}</svg></i><b>${txt}</b></div></div>`).join('');
  dots.innerHTML=PEOPLE.map((_,i)=>`<button aria-label="Foto ${i+1}" data-i="${i}"></button>`).join('');
  const cs=$$('.pcard',t),ds=$$('button',dots),N=cs.length;let cur=3,timer;
  function lay(){const step=Math.min(200,innerWidth*.26);cs.forEach((c,i)=>{let d=i-cur;if(d>N/2)d-=N;if(d<-N/2)d+=N;const a=Math.abs(d);
@@ -1775,7 +1791,7 @@ const PEOPLE=[
    c.style.zIndex=10-a;c.style.opacity=a>3?0:1;c.classList.toggle('on',a===0);c.style.filter=(a&&innerWidth>780)?`brightness(${1-a*.08}) saturate(${1-a*.15})`:'none'});
    ds.forEach((d,i)=>d.classList.toggle('on',i===cur))}
  function go(i){cur=(i+N)%N;lay()}
- function auto(){clearInterval(timer);timer=setInterval(()=>go(cur+1),2600)}
+ function auto(){clearInterval(timer);timer=setInterval(()=>{if(!document.querySelector('.hero').classList.contains('off')&&!document.hidden)go(cur+1)},2600)}
  cs.forEach(c=>c.onclick=()=>{go(+c.dataset.i);auto()});ds.forEach(d=>d.onclick=()=>{go(+d.dataset.i);auto()});
  $('#fan').addEventListener('mouseenter',()=>clearInterval(timer));$('#fan').addEventListener('mouseleave',auto);
  addEventListener('resize',lay);lay();auto();})();
@@ -1828,11 +1844,11 @@ const CH=[
 ];
 function play(card){
   const d=CH[card.dataset.chat],box=$('.chat',card);
-  box.innerHTML=`<div class="chh"><div class="app-ic"><img src="assets/pluma-icone.png" alt=""></div><div>${d.n}<small>● IA Pluma respondendo</small></div></div>`;
+  box.innerHTML=`<div class="chh"><div class="app-ic"><img loading="lazy" decoding="async" src="assets/pluma-icone.webp" alt=""></div><div>${d.n}<small>● IA Pluma respondendo</small></div></div>`;
   const ty=document.createElement('div');ty.className='typ';ty.innerHTML='<i></i><i></i><i></i>';let t=500;
   d.m.forEach(([w,txt])=>{if(w==='b'){setTimeout(()=>{box.appendChild(ty);ty.classList.add('on')},t);t+=1000}
     setTimeout(()=>{ty.classList.remove('on');const m=document.createElement('div');m.className='msg '+w;m.textContent=txt;box.appendChild(m);requestAnimationFrame(()=>requestAnimationFrame(()=>m.classList.add('show')))},t);t+=w==='u'?900:650});
-  setTimeout(()=>play(card),t+4500)}
+  setTimeout(function again(){if(document.querySelector('#ia').classList.contains('off')||document.hidden){setTimeout(again,1500);return}play(card)},t+4500)}
 const pio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$('.phc').forEach((c,i)=>setTimeout(()=>play(c),i*1200));pio.disconnect()}}),{threshold:.25});
 pio.observe($('.phones'));
 
@@ -2006,6 +2022,14 @@ $$('a[href*="wa.me/5500000000000"]').forEach(a=>a.href=a.href.replace('550000000
  const groups=new Map();
  $$('.rv').forEach(el=>{const p=el.parentElement;if(!groups.has(p))groups.set(p,[]);groups.get(p).push(el)});
  groups.forEach(list=>list.forEach((el,i)=>el.style.setProperty('--rd',Math.min(i,5)*90+'ms')));
+})();
+
+
+/* ===== desempenho: pausa o que está fora da tela ===== */
+(function(){
+ const secs=document.querySelectorAll('.hero,.tech,.tst,#ia,#processo,.faqd,.fin,.foot,.dark,#servicos');
+ const io2=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)),{rootMargin:'120px 0px'});
+ secs.forEach(x=>io2.observe(x));
 })();
 
 /* FAQ */
